@@ -1,0 +1,261 @@
+001	City of New York	New York	NY	Bronx, Kings, New York, Queens, and Richmond Counties	NY, New York
+002	Board of Commissioners of the Port of New Orleans	New Orleans	LA	Orleans, Jefferson, St. Bernard and St. Tammany Parishes	LA, New Orleans
+003	San Francisco Port Commission	San Francisco	CA	City and County of San Francisco, San Mateo County, Contra Costa, Marin and Solano Counties and portions of Napa and Sonoma Counties	CA, San Francisco
+005	Port of Seattle	Seattle	WA	King and Snohomish Counties	WA, Seattle
+007	Puerto Rico Industrial Development Company	Mayaguez	PR		PR, San Juan
+008	Toledo-Lucas County Port Authority	Toledo	OH	Defiance, Erie, Fulton, Henry, Lucas, Ottawa, Paulding, Sandusky, Williams, and Wood Counties	OH, Toledo-Sandusky
+009	State of Hawaii	Honolulu	HI	City and County of Honolulu, County of Hawaii, County of Kauai and County of Maui	HI, Honolulu Int. Airport
+012	McAllen Foreign Trade Zone, Inc.	McAllen	TX	Hidalgo County	TX, Hildago
+014	Arkansas Economic Development Commission	Little Rock	AR	Clark, Conway, Dallas, Faulkner, Garland, Grant, Hot Spring, Jefferson, Lonoke, Montgomery, Nevada, Pike, Pulaski, Pope, Saline, Yell and White Counties	AR, Little Rock-N.L.R.
+015	Greater Kansas City Foreign-Trade Zone, Inc.	Kansas City	MO	Andrew, Bates, Buchanan, Caldwell, Carroll, Cass, Chariton, Clay, Clinton, Cooper, Daviess, DeKalb, Henry, Holt, Howard, Jackson, Johnson, Lafayette, Livingston, Pettis, Platte, Ray and Saline Counties	MO, Kansas City
+016	Sault Ste. Marie Economic Development Corporation	Sault Ste. Marie	MI	Chippewa County	MI, Sault Ste. Marie
+017	Greater Kansas City Foreign-Trade Zone, Inc.	Kansas City	KS	Wyandotte, Johnson, Douglas, Shawnee, Leavenworth, Miami, Atchison, Jefferson and Franklin Counties	MO, Kansas City
+018	City of San Jose Office of Economic Development	San Jose	CA	City of San Jose, Santa Clara County and the Cities of Santa Cruz and Scotts Valley in Santa Cruz County and the Cities of Fremont, Hayward, Newark and Union City in Alameda County, California	CA, San Jose International Airport
+019	Greater Omaha Chamber of Commerce	Omaha	NE	Burt, Cass, Dodge, Douglas, Sarpy, Saunders and Washington Counties	NE, Omaha
+020	Virginia Port Authority	Norfolk	VA	Accomack (partial), Gloucester, Isle of Wight, James City, Mathews, Northampton, Southampton, Sussex, Surry and York, and the Cities of Chesapeake, Franklin, Hampton, Newport News, Norfolk, Poquoson, Portsmouth, Suffolk, Virginia Beach and Williamsburg, Virginia, as well as the Counties of Camden, Chowan, Currituck, Gates, Hertford, Pasquotank and Perquimans Counties, North Carolina and the City of Elizabeth City, North Carolina	VA, Norfolk
+021	South Carolina State Ports Authority	Dorchester County	SC	Beaufort, Berkeley, Charleston, Colleton, Dorchester, Georgetown, Hampton, Jasper, Orangeburg and Williamsburg Counties, South Carolina	SC, Charleston
+022	Illinois International Port District	Chicago	IL	Cook, DuPage, Grundy, Kankakee, Kendall, Lake and Will Counties and portions of McHenry and Kane Counties	IL, Chicago
+023	County of Erie	Buffalo	NY	Erie County	NY, Buffalo-Niagara Falls
+024	Eastern Distribution Center, Inc.	Pittston	PA		PA, Wlks-Barre/Scranton
+025	Broward County	Broward County	FL	Broward County	FL, Pt. Everglades
+026	Georgia Foreign Trade Zone, Inc.	Atlanta	GA	Banks, Barrow, Bartow, Bibb, Butts, Carroll, Chattooga, Cherokee, Clarke, Clayton, Cobb, Columbia, Coweta, Crawford, Dawson, DeKalb, Douglas, Fayette, Floyd, Forsyth, Fulton, Gilmer, Gordon, Greene, Gwinnett, Hall, Haralson, Harris, Heard, Henry, Jackson, Jasper, Jones, Lamar, Lumpkin, Meriwether, Monroe, Morgan, Murray, Muscogee, Newton, Oconee, Paulding, Pickens, Pike, Polk, Putnam, Richmond, Rockdale, Spalding, Talbot, Troup, Upson, Walker, Walton and Whitfield Counties, Georgia in their entirety as well as portions of Franklin, Houston, Peach, Twiggs, and White Counties, Georgia	GA, Atlanta
+027	Massachusetts Port Authority	Boston	MA		MA, Logan Airport-Boston
+028	City of New Bedford	New Bedford	MA	Bristol and Plymouth Counties	MA, New Bedford
+029	Louisville & Jefferson County Riverport Authority	Louisville	KY	Anderson, Breckinridge, Bullitt, Butler, Carroll, Crittenden, Daviess, Franklin, Hancock, Henderson, Henry, Hopkins, Jefferson, McLean, Meade, Muhlenberg, Nelson, Ohio, Oldham, Shelby, Spencer, Trimble, Union, Webster, and Woodford Counties	KY, Louisville
+030	World Trade Center Utah	Salt Lake City	UT	Davis, Morgan, Salt Lake, Utah and Weber Counties, Utah and the cities of Brigham City, Corinne, Honeyville, Perry, Erda, Grantsville, Lake Point, Mills Junction, Rush Valley, Stansbury Park, Stockton, Terra, Tooele, Vernon, Heber City, Midway, Coalville, Deer Mountain, Echo, Francis, Henefer, Kamas, Kimball Junction, Oakley, Park City, Peoa, Samak, Silver Summit, Snyderville, Wanship, Woodland and Mantua, Utah	UT, Salt Lake City
+031	America's Central Port District	Granite City	IL	Bond, Calhoun, Clinton, Greene, Jersey, Macoupin, Madison, Monroe, Montgomery, Randolph, St. Clair, and Washington Counties	MO, St. Louis
+032	Greater Miami Foreign-Trade Zone, Inc.	Miami	FL	Miami-Dade County, Florida	FL, Miami
+033	Regional Industrial Development Corporation of Southwestern Pennsylvania	Pittsburgh	PA	Allegheny, Armstrong, Beaver, Butler, Fayette, Greene, Indiana, Lawrence, Somerset, Washington, and Westmoreland Counties	PA, Pittsburgh
+034	Niagara County Industrial Development Agency	Niagara County	NY		NY, Buffalo-Niagara Falls
+035	Philadelphia Regional Port Authority	Philadelphia	PA	Berks, Bucks, Chester, Delaware, Lancaster, Montgomery, and Philadelphia Counties	PA, Philadelphia Int'l Airport
+036	Board of Trustees of the Galveston Wharves	Galveston	TX	Galveston County	TX, Galveston
+037	County of Orange	Orange County	NY	Duchess, Orange, and Rockland Counties	NJ, Newark
+038	South Carolina State Ports Authority	Spartanburg County	SC	Abbeville, Anderson, Cherokee, Greenville, Greenwood, Laurens, Oconee, Pickens, Spartanburg, and Union Counties	SC, Greenville-Sptburg
+039	Dallas/Fort Worth Intl Airport Board	DFW Airport	TX	Dallas, Tarrant, Kaufman, Collin, Grayson, Denton, Hunt and Hill Counties	TX, Dallas-Fort Worth
+040	Cleveland Cuyahoga County Port Authority	Cleveland	OH	Cuyahoga, Geauga, Lorain, and Lake Counties	OH, Cleveland
+041	Port of Milwaukee	Milwaukee	WI	Dodge, Fond du Lac, Jefferson, Kenosha, Milwaukee, Ozaukee, Racine, Rock, Sheboygan, Walworth, Washington, and Waukesha Counties	WI, Milwaukee
+042	Greater Orlando Aviation Authority	Orlando	FL	Orange County	FL, Orlando
+043	City of Battle Creek	Battle Creek	MI	Allegan, Barry, Berrien, Branch, Calhoun, Cass, Clinton, Eaton, Ingham, Ionia, Jackson, Kalamazoo, St. Joseph, and Van Buren Counties	MI, Battle Creek
+044	State of New Jersey Department of State	Mt. Olive, New Jersey	NJ		NJ, Newark
+045	Port of Portland	Portland	OR	Clackamas, Multnomah and Washington Counties	OR, Portland
+046	Greater Cincinnati FTZ, Inc.	Cincinnati	OH	Brown, Butler, Clermont, Hamilton, and Warren Counties	OH, Cincinnati-Lawrenceburg
+047	Northern Kentucky Foreign Trade Zone, Inc.	Boone County	KY	Boone, Campbell, and Kenton Counties	OH, Cincinnati-Lawrenceburg
+049	Port Authority of NY and NJ	Newark/Elizabeth	NJ	Hudson County, and those portions of Bergen, Essex, Middlesex, Monmouth, Morris, Passaic, Union, and Somerset Counties, New Jersey included within the Port Authority of New York & New Jersey's jurisdiction known as the Port District.	NJ, Newark
+050	Board of Harbor Commissioners of the Port of Long Beach	Long Beach	CA	Orange County and portions of Los Angeles and San Bernardino Counties, CA	CA, Long Beach
+051	Duluth Seaway Port Authority	Duluth	MN	Carlton County, and portions of Itasca, Lake, and St. Louis Counties	MN, Duluth
+052	Suffolk County	Suffolk County	NY	portions of Suffolk County	NY, J.F.K. Int. Airport
+053	City of Tulsa-Rogers County Port Authority	Rogers County	OK	Rogers County	OK, Tulsa
+054	Clinton County	Clinton County	NY	Clinton County	NY, Champlain-Rouses Pt.
+055	Greater Burlington Industrial Corporation	Burlington	VT		VT, Burlington
+056	City of Oakland	Oakland	CA		CA, San Francisco
+057	Charlotte Regional Business Alliance	Mecklenburg County	NC	Alexander, Anson, Cabarrus, Caldwell, Catawba, Cleveland, Gaston, Iredell, Lincoln, Mecklenburg, Polk, Rowan, Rutherford, Stanly, and Union Counties	NC, Charlotte
+058	City of Bangor	Bangor	ME	Hancock, Penobscot, Piscataquis, Waldo, and Washington Counties	ME, Bangor
+059	Lincoln Foreign-Trade Zone, Inc.	Lincoln	NE	Lancaster, Otoe and Seward Counties	NE, Omaha
+060	Nogales-Santa Cruz County Economic Development Foundation, Inc.	Nogales	AZ	Santa Cruz	AZ, Nogales
+061	Department of Economic Development and Commerce	San Juan	PR		PR, San Juan
+062	Brownsville Navigation District	Brownsville	TX	Cameron County	TX, Brownsville-Cameron
+063	Prince George's County Government	Prince George's County	MD	Prince George's County	DC, Washington
+064	Jacksonville Port Authority	Jacksonville	FL	Baker, Bradford, Clay, Columbia, Duval, Flagler, Nassau, Putnam and St. Johns Counties and a portion of Alachua County.	FL, Jacksonville
+065	Panama City Port Authority	Panama City	FL	Bay and Washington Counties	FL, Panama City
+068	City of El Paso	El Paso	TX		TX, El Paso
+070	Greater Detroit Foreign-Trade Zone, Inc.	Detroit	MI	Livingston, Macomb, Monroe, Oakland, Washtenaw, and Wayne Counties, as well as a portion of Lenawee County	MI, Detroit
+071	Economic and Industrial Development Commission of Windsor Locks	Windsor Locks	CT	Hartford, Litchfield, Middlesex, Tolland, and Windham Counties	CT, Hartford
+072	Indianapolis Airport Authority	Indianapolis	IN	Bartholomew, Benton, Boone, Carroll, Cass, Clay, Clinton, Decatur, Delaware, Fayette, Fountain, Franklin, Grant, Greene, Hamilton, Hancock, Hendricks, Henry, Howard, Jennings, Johnson, Lawrence, Madison, Marion, Miami, Monroe, Montgomery, Morgan, Owen, Parke, Putnam, Rush, Shelby, Tippecanoe, Tipton, Union, Vermillion, Vigo, Warren, Wayne, and White Counties	IN, Indianapolis
+073	Maryland Department of Transportation, Maryland Aviation Administration	BWI AIrport	MD		MD, Baltimore
+074	City of Baltimore	Baltimore	MD	City of Baltimore and Counties of Anne Arundel, Baltimore, Cecil, Harford, Howard, and Queen Anne's	MD, Baltimore
+075	City of Phoenix	Phoenix	AZ	Maricopa County (excluding the City of Mesa) and portions of Pinal and Yavapai Counties.	AZ, Phoenix
+076	Bridgeport Port Authority	Bridgeport	CT	Fairfield and Litchfield Counties as well as a portion of New Haven County	CT, Bridgeport
+077	The City of Memphis	Memphis	TN	Shelby County	TN, Memphis
+078	Metropolitan Government of Nashville and Davidson County	Nashville	TN	Cannon, Cheatham, Davidson, Dickson, Macon, Maury, Montgomery, Robertson, Rutherford, Smith, Sumner, Trousdale, Williamson and Wilson Counties, TN	TN, Nashville
+079	City of Tampa c/o Tampa Port Authority	Tampa	FL	Counties of Hillsborough and Polk and the City of Tampa	FL, Tampa
+080	City of San Antonio	San Antonio	TX	Counties of Bexar (entire), Comal (portion) and Guadalupe (portion)	TX, San Antonio
+081	Pease Development Authority, Division of Ports and Harbors	Portsmouth	NH	Cheshire, Hillsborough, Rockingham, Strafford, and Sullivan Counties. Belknap (partial), Carroll (partial), Grafton (partial), and Merrimack (partial) Counties	NH, Portsmouth
+082	City of Mobile, AL	Mobile	AL	Mobile, Baldwin, Butler (portion), Choctaw (portion), Clarke, Conecuh, Escambia, Monroe, Washington and Wilcox (portion) Counties	AL, Mobile
+083	Huntsville-Madison County Airport	Huntsville	AL	Cherokee, Colbert, Cullman, DeKalb, Franklin, Jackson, Lauderdale, Lawrence, Limestone, Madison, Marshall, Marion, Morgan, and Winston Counties, Alabama	AL, Huntsville
+084	Port of Houston Authority	Houston	TX	Harris, Waller and Wharton Counties	TX, Houston
+085	Port of Everett	Everett, WA	WA		WA, Everett
+086	Port of Tacoma	Tacoma	WA	Pierce County	WA, Tacoma
+087	Lake Charles Harbor & Terminal District	Lake Charles	LA		LA, Lake Charles
+088	Great Falls International Airport	Great Falls	MT		MT, Great Falls
+089	Las Vegas Global Economic Alliance	Clark County	NV	Clark County	NV, Las Vegas
+090	County of Onondaga Office of Econ. Development	Onondaga County	NY	Cayuga, Madison, Onondaga, and Oswego Counties	NY, Syracuse
+092	Mississippi Coast Foreign-Trade Zone, Inc.	Harrison County	MS		MS, Gulfport
+093	Central Pines Regional Council	Raleigh-Durham	NC	Chatham, Durham, Franklin, Granville, Harnett, Johnston, Lee, Moore, Orange, Person, Sampson, Vance, Wake, Warren and Wilson Counties, North Carolina	NC, Durham
+094	City of Laredo	Laredo	TX	Webb County	TX, Laredo
+095	Starr County Industrial Foundation	Starr County	TX		TX, Rio Grande City
+096	City of Eagle Pass	Eagle Pass	TX	Maverick County	TX, Eagle Pass
+098	City of Birmingham	Birmingham	AL		AL, Birmingham
+099	Delaware Department of State	Wilmington	DE	Kent, New Castle, Sussex Counties	DE, Wilmington
+100	Greater Dayton Foreign-Trade Zone, Inc.	Dayton	OH	Auglaize, Darke, Fayette, Greene, Mercer, Miami, Montgomery, Preble, and Shelby Counties	OH, Dayton
+101	AMES Material Services, Inc.	Clinton County	OH		OH, Dayton
+102	St. Louis County Port Authority	St. Louis	MO	City of St. Louis and St. Louis County	MO, St. Louis
+103	Grand Forks Region Economic Development Corporation	Grand Forks	ND	Grand Forks County	ND, Pembina
+104	World Trade Center Savannah, LLC	Savannah	GA	Bulloch, Bryan, Candler, Chatham, Columbia, Effingham, Emanuel, Evans, Jenkins, Liberty, Long, Richmond, Screven, Tattnall, Toombs, and Treutlen Counties and a portion of Burke County	GA, Savannah
+105	Rhode Island Commerce Corporation	Providence and North Kingstown	RI	Bristol, Kent, Newport, Providence, and Washington Counties	RI, Providence
+106	Port Authority of Greater Oklahoma City	Oklahoma	OK	Blaine, Caddo, Canadian, Cleveland, Comanche, Custer, Garfield, Garvin, Grady, Kay, Kingfisher, Lincoln, Logan, McClain, Noble, Oklahoma, Payne, Pontotoc, Pottawatomie, Seminole and Stephens Counties	OK, Oklahoma City
+107	The Iowa Foreign Trade Zone Corporation	Polk County	IA	Adair, Adams, Audubon, Boone, Calhoun, Carroll, Cass, Clarke, Dallas, Decatur, Greene, Guthrie, Hamilton, Hardin, Jasper, Lucas, Madison, Mahaska, Marion, Marshall, Monroe, Polk, Poweshiek, Ringgold, Story, Union, Warren, Wayne and Webster Counties, Iowa	IA, Des Moines
+108	City of Valdez	Valdez	AK		AK, Valdez
+109	The County of Jefferson	Watertown	NY	Jefferson County	NY, Alexandria Bay
+110	City of Albuquerque Aviation Department	Albuquerque	NM	Bernalillo and Valencia Counties and the Cities of Santa Fe, Rio Rancho, Bernalillo and Moriarty	NM, Albuquerque
+112	Colorado Springs Foreign-Trade Zone, Inc.	El Paso County	CO		CO, Denver
+113	Ellis County Trade Zone Corporation	Ellis County	TX	Ellis and Navarro Counties	TX, Dallas-Fort Worth
+114	EDC, Inc. The Economic Development Council for the Peoria Area	Peoria	IL	Peoria, Cass, Champaign, Dewitt, Ford, Fulton, Knox, Livingston, Logan, Macon, Marshall, Mason, McDonough, McLean, Menard, Piatt, Putnam, Sangamon, Schuyler, Stark, Tazewell, Woodford Counties and portions of Bureau and LaSalle Counties	IL, Peoria
+115	Foreign-Trade Zone of Southeast Texas, Inc.	Beaumont	TX		TX, Port Arthur
+116	Foreign-Trade Zone of Southeast Texas, Inc.	Port Arthur	TX		TX, Port Arthur
+117	Foreign-Trade Zone of Southeast Texas, Inc.	Orange	TX		TX, Port Arthur
+118	Ogdensburg Bridge and Port Authority	Ogdensburg	NY	St. Lawrence County	NY, Ogdensburg
+119	Greater Metropolitan Area FTZ Commission	Minneapolis-St. Paul	MN	Isanti, Chisago, Sherburne, Wright, Anoka, Washington, Ramsey, Hennepin, McLeod, Carver, Scott, Dakota, Sibley, LeSueur, and Rice Counties	MN, Minneap.-St. Paul
+120	Cowlitz Economic Development Council	Cowlitz County	WA		WA, Longview
+121	Capital District Regional Planning Commission	Albany	NY	Albany, Columbia, Fulton, Greene, Montgomery, Rensselaer, Saratoga, Schenectady, Warren, and Washington Counties	NY, Albany
+122	Port of Corpus Christi Authority	Corpus Christi	TX	Nueces, San Patricio, Aransas, Jim Wells, Kleberg, Bee and Refugio Counties	TX, Corpus Christi
+123	World Trade Center Denver	Denver	CO	Adams, Arapahoe, Broomfield, Denver, Douglas, Elbert, and Morgan Counties and a portion of Larimer and Weld Counties, Colorado	CO, Denver
+124	Port of South Louisiana	Gramercy	LA	St. Charles, St. John the Baptist, St. James, La Fourche, St. Mary, Tangipahoa, Plaquemines and Assumption Parishes	LA, Gramercy
+125	St. Joseph County Airport Authority	South Bend	IN	Elkhart, Kosciusko, LaPorte, Marshall, St. Joseph, and Starke Counties	IL, Chicago
+126	Economic Development Authority of Western Nevada	Reno	NV	Carson City, Douglas and Storey Counties as well as portions of Churchill. Lyon and Washoe Counties	NV, Reno
+127	Richland-Lexington Airport District, Columbia Metropolitan Airport	West Columbia	SC	Aiken, Allendale, Bamberg, Barnwell, Calhoun, Clarendon, Edgefield, Fairfield, Kershaw, Lee, Lexington, McCormick, Newberry, Richland, Saluda and Sumter Counties	SC, Columbia
+128	Lummi Indian Business Council	Whatcom County	WA	Lummi Nation property which encompasses the Lummi Indian Reservation plus all property owned by the Lummi Nation outside the exterior boundaries of the Lummi Indian Reservation in Washington	WA, Bellingham
+129	Port of Bellingham	Bellingham	WA	Whatcom County	WA, Bellingham
+132	International Port of Coos Bay Commission	Coos Bay	OR		OR, Coos Bay
+133	Quad Cities Chamber of Commerce, Inc.	Quad-Cities, Iowa/Illinois	IA	Henderson, Henry, Mercer, Rock Island and Warren Counties, Illinois as well as Cedar, Clinton, Des Moines, Dubuque, Henry, Jackson, Johnson, Jones, Lee, Louisa, Muscatine, Scott and Washington Counties, Iowa	IA, Davenport, Moline and Rock Island, IL
+134	Chattanooga Chamber Foundation	Chattanooga	TN	Counties of Hamilton, Marion, Grundy, Warren, Sequatchie, Bledsoe, Rhea, Meigs, Bradley, Polk and McMinn	TN, Chattanooga
+135	Port of Palm Beach District	Palm Beach County	FL	Martin, Palm Beach and St. Lucie County (with the exception of Sites 1 through 4 of FTZ 218, which are located in St. Lucie County)	FL, West Palm Beach
+136	Canaveral Port Authority	Brevard County	FL	Brevard County	FL, Port Canaveral
+137	Washington Dulles Foreign-Trade Zone	Washington Dulles International Airport	VA	Arlington, Clarke, Fairfax, Fauquier, Frederick, Loudoun, and Prince William Counties, and the City of Alexandria	DC, Washington
+138	Columbus Regional Airport Authority	Franklin County	OH	Champaign, Clark, Coshocton, Crawford, Delaware, Fairfield, Franklin, Hocking, Knox, Licking, Logan, Madison, Marion, Morrow, Muskingum, Perry, Pickaway, Pike, Ross, Union, Vinton, and Wyandot Counties, as well as portions of Athens, Guernsey, and Highland Counties	OH, Columbus
+139	Arizona Regional Economic Development Foundation	Sierra Vista	AZ	A portion of Cochise County, Arizona	AZ, Naco
+140	City of Flint	Flint	MI		MI, Saginaw-Bay City
+141	County of Monroe	Rochester	NY	Monroe County	NY, Rochester
+142	South Jersey Port Corporation	Salem/Millville	NJ	Burlington, Camden, Cape May, Cumberland, Gloucester, Mercer, and Salem Counties	PA, Philadelphia
+143	Sacramento-Yolo Port District	Sacramento	CA		CA, Sacramento
+144	Brunswick and Glynn County Development Authority	Brunswick	GA	Appling, Atkinson, Brantley, Camden, Charlton, Coffee, Glynn, Jeff Davis, McIntosh, Ware, and Wayne Counties	GA, Brunswick
+145	Caddo-Bossier Parishes Port Commission	Shreveport	LA	Caddo and Bossier Parishes	LA, Shreveport-Bossier Cty
+146	Bi-State Authority	Lawrence County	IL	Clay, Crawford, Edwards, Hamilton, Lawrence, Richland and Wayne Counties	IN, Evansville
+147	FTZ Corp of Southern Pennsylvania	Berks County	PA	Adams, Berks, Cumberland, Dauphin, Franklin, Fulton, Juniata, Lancaster, Lebanon, Perry, and York Counties	PA, Harrisburg
+148	The Industrial Development Board of Blount County and the Cities of Alcoa and Maryville	Knoxville	TN	Anderson, Blount, Campbell, Claiborne, Cocke, Cumberland, Grainger, Jefferson, Knox, Loudon, Monroe, Morgan, Roane, Scott, Sevier and Union Counties, Tennessee	TN, Knoxville
+149	Port Freeport	Freeport	TX	Brazoria and Fort Bend Counties	TX, Freeport
+150	Westport Economic Development Corporation	El Paso	TX		TX, El Paso
+151	Findlay/Hancock County Chamber of Commerce	Findlay	OH	Allen, Hancock, Hardin, Putnam, Seneca, and Van Wert Counties	OH, Toledo-Sandusky
+152	Ports of Indiana	Burns Harbor	IN	Fulton, Jasper, Lake, La Porte, Newton, Porter, Pulaski, and Starke Counties	IL, Chicago
+153	City of San Diego	San Diego	CA	City and County of San Diego and a western portion of Riverside County	CA, San Diego
+154	Greater Baton Rouge Port Commission	Baton Rouge	LA		LA, Baton Rouge
+155	Calhoun-Victoria Foreign-Trade Zone, Inc.	Calhoun/Victoria Counties	TX	Calhoun, Victoria and Matagorda Counties	TX, Port Lavaca
+156	Hidalgo County Regional Foreign Trade Zone	Hidalgo County	TX		TX, Progresso
+157	Natrona County International Airport	Casper	WY	a portion of Natrona County	WY, Natrona County Intl. Airport
+158	Greater Mississippi Foreign-Trade Zone, Inc.	Vicksburg/Jackson	MS	Claiborne, Grenada, Hinds, Madison, Marshall, Panola, Pontotoc, Rankin, Tate, Warren and Washington Counties in their entirety and portions of Lee and Tishomingo Counties	MS, Vicksburg
+160	Municipality of Anchorage	Anchorage	AK	Municipality of Anchorage	AK, Anchorage
+161	Board of County Commissioners of Sedgwick County	Sedgwick County	KS	Butler, Harvey, McPherson, Reno, Saline, Sedgwick and Sumner Counties	KS, Wichita
+162	Greater New Haven Chamber of Commerce	New Haven	CT		CT, New Haven
+163	CODEZOL C.D.	Ponce	PR		PR, Ponce
+164	Muskogee City-County Port Authority	Muskogee	OK	Muskogee County	OK, Tulsa
+165	City of Midland, c/o Midland International Airport	Midland	TX		TX, Midland International Airport
+166	Vision Foreign-Trade Zone, Inc.	Homestead	FL		FL, Miami
+167	Brown County	Brown County	WI		WI, Green Bay
+168	Metroplex International Trade Development Corporation	Dallas/Fort Worth	TX		TX, Dallas-Fort Worth
+169	Manatee County Port Authority	Manatee County	FL		FL, Port Manatee
+170	Ports of Indiana	Clark County	IN	Brown, Clark, Dearborn, Floyd, Harrison, Jackson, Jefferson, Ohio, Ripley, Scott, Switzerland, and Washington Counties	KY, Louisville
+171	Liberty County Economic Development Corp.	Liberty County	TX	Liberty and Chambers Counties	TX, Houston
+172	County of Oneida	Oneida County	NY	Oneida County	NY, Utica
+173	Port of Grays Harbor	Grays Harbor	WA		WA, Aberdeen-Hoquiam
+174	The Chamber of Southern Arizona	Tucson	AZ	Pima County	AZ, Tucson
+175	Cedar Rapids Airport Commission	Cedar Rapids	IA	Benton, Buchanan, Cedar, Clinton, Delaware, Johnson, Jones, Linn, Louisa, Muscatine and Scott Counties	IA, Des Moines
+176	Greater Rockford Airport Authority	Rockford	IL	Winnebago, Stephenson, Ogle, Lee, DeKalb, and Boone Counties, and portions of Bureau, McHenry, Kane, Putnam and LaSalle Counties	IL, Greater Rockford Airport
+177	Ports of Indiana	Evansville	IN	Crawford, Daviess, Dubois, Gibson, Knox, Martin, Orange, Perry, Pike, Posey, Spencer, Sullivan, Vanderburgh, and Warrick Counties	IN, Evansville
+179	Madawaska Foreign Trade Zone Corporation	Madawaska	ME	the towns of Fort Kent, Frenchville, Grand Isle, Madawaska, St. Agatha, and Van Buren	ME, Madawaska
+181	Northeast Ohio Joint Office of Economic Development (JOED)	Akron/Canton	OH	Ashtabula, Columbiana, Mahoning, Medina, Portage, Richland, Stark, Summit, Trumbull, and Wayne Counties	OH, Cleveland
+182	City of Fort Wayne, IN	Fort Wayne	IN	Adams, Allen, Blackford, DeKalb, Huntington, Jay, LaGrange, Noble, Randolph, Steuben, Wabash, Wells, and Whitley Counties	IN, Fort Wayne Airport
+183	Foreign Trade Zone of Central Texas, Inc.	Austin	TX	Bastrop, Caldwell, Hays, Travis and Williamson Counties	TX, Austin
+185	County of Culpeper	Culpeper County	VA	Culpeper, Greene, Madison, Orange, Page, Rappahannock, Shenandoah, and Warren Counties	VA, Front Royal
+186	City of Waterville	Waterville	ME	Androscoggin, Cumberland, Kennebec, Knox, Lincoln, Sagadahoc, and Waldo Counties, and Somerset (partial) County	ME, Belfast
+187	Northern Express Transportation, Inc.	Toole County	MT		MT, Sweetgrass
+189	KOM Foreign Trade Zone Authority	Kent/Ottawa/Muskegon Counties	MI	Kent, Muskegon, and Ottawa Counties	MI, Grand Rapids
+191	City of Palmdale Economic Development	Palmdale	CA	Portion of Los Angeles County	CA, Los Angeles
+193	Pinellas County Economic Development	Pinellas County	FL	Hernando, Pasco and Pinellas Counties	FL, St. Petersburg
+195	Fairbanks Economic Development Corp.	Fairbanks	AK		AK, Fairbanks
+196	Alliance Corridor, Inc.	Fort Worth	TX	Alliance Corridor area of Denton and Tarrant Counties	TX, Fort Worth Alliance Airport
+197	Board of County Commissioners of Dona Ana County	Doña Ana County	NM	Dona Ana County, New Mexico	NM, Santa Teresa
+198	The County of Volusia	Volusia County, Florida	FL	Volusia County	FL, Daytona Beach Airport
+199	Texas City Foreign-Trade Zone Corp.	Texas City	TX		TX, Houston
+200	County of Mercer	Mercer County, New Jersey	NJ	Mercer County	PA, Philadelphia
+201	HEDIC (Holyoke Economic Development and Industrial Corporation)	Holyoke	MA		MA, Springfield
+202	Board of Harbor Commissioners of the City of Los Angeles	Los Angeles	CA	Orange County and portions of San Bernardino and Los Angeles Counties	CA, Los Angeles
+203	Moses Lake Public Corporation	Moses Lake	WA	Adams, Benton, Chelan, Columbia, Douglas, Franklin, Grant, Kittitas, Lincoln, Okanogan (portion - see attached map), Walla Walla, Yakima (portion - see attached map)	WA, Moses Lake
+204	Tri-Cities Airport Authority	Tri-Cities	TN	Sullivan, Hawkins, Greene, Washington, Unicoi, Carter, Hamblen, and Johnson Counties, TN; Buchanan, Dickenson, Wise, Lee, Russell, Scott and Washington Counties, VA and the Cities of Norton and Bristol, VA	TN, Bountville, Tri-City User Fee Airport
+205	Board of Harbor Commissioners, Oxnard Harbor District	Port Hueneme	CA	Ventura County	CA, Port Hueneme
+207	Capital Region Airport Commission	Richmond	VA	Counties of Amelia, Appomattox, Brunswick, Buckingham, Caroline, Charles City, Charlotte, Chesterfield, Cumberland, Dinwiddie, Essex, Greensville, Goochland, Hanover, Henrico, King and Queen, King George, King William, Lancaster, Lunenburg, Mecklenburg, Middlesex, New Kent, Northumberland, Nottoway, Powhatan, Prince Edward, Prince George, Richmond and Westmoreland and the Cities of Colonial Heights, Emporia, Hopewell, Petersburg, and Richmond	VA, Richmond-Petersburg
+208	New London Foreign Trade Zone Commission, Office of Development and Planning	New London	CT	New London County	CT, New London
+210	Economic Development Alliance of St. Clair County	St. Clair County	MI	Huron, Lapeer, Macomb, Sanilac, and St. Clair Counties	MI, Port Huron
+212	Puyallup Tribal Foreign-Trade Zone	Tacoma	WA		WA, Port Townsend
+213	Lee County Port Authority	Fort Myers, FL	FL	Charlotte, Collier and Lee Counties	FL, Fort Myers Airport
+214	North Carolina Department of Transportation	Lenoir County	NC	Beaufort, Bladen, Brunswick, Carteret, Columbus, Craven, Cumberland, Duplin, Edgecombe, Greene, Hyde, Jones, Lenoir, Nash, New Hanover, Onslow, Pamlico, Pender, Pitt, Robeson (portion east of I-95), Wayne, and Wilson Counties, North Carolina	NC, Morehead-Beaufort
+215	Sebring Airport Authority, Sebring Regional Airport	Sebring	FL	DeSoto, Glades, Hardee, Hendry, Highlands and Okeechobee Counties and the Cities of Belle Glade and Pahokee	FL, Port Manatee
+216	Port of Olympia	Olympia	WA	Thurston County and portions of Kitsap, Lewis and Mason Counties, WA	WA, Olympia
+218	St. Lucie County	St. Lucie County	FL	St Lucie, Indian River and Okeechobee Counties, FL	FL, Fort Pierce
+219	Greater Yuma Economic Development Corporation	Yuma	AZ	Yuma County	AZ, San Luis
+220	Sioux Falls Development Foundation	Sioux Falls	SD	Bon Homme, Brookings, Clay, Davison, Duel, Hamlin, Hanson, Hutchinson, Kingsbury, Lake, Lincoln, McCook, Miner, Minnehaha, Moody, Sanborn, Turner, Union, Yankton Counties	SD, Sioux Falls
+221	City of Mesa Office of Economic Development	Mesa	AZ	City of Mesa	AZ, Phoenix
+222	Montgomery Area Chamber of Commerce	Montgomery	AL		AL, Birmingham
+223	Memphis International Trade Development Corporation	Memphis	TN		TN, Memphis
+224	Spokane Airport Board	Spokane	WA		WA, Spokane
+225	City of Springfield Airport Board	Springfield	MO	Barry, Barton, Cedar, Christian, Dade, Dallas, Douglas Greene, Hickory, Howell (partial), Jasper, Laclede, Lawrence, McDonald, Newton, Ozark, Polk, Stone, Taney, Texas (partial), Vernon, Webster and Wright Counties	MO, Springfield
+226	Board of Supervisors of the County of Merced	Merced	CA	Portions of Fresno, Kings, Madera, Mariposa, Merced, Stanislaus and Tulare Counties	CA, Fresno
+227	Rural Enterprises of Oklahoma, Inc.	Durant	OK		TX, Dallas-Fort Worth
+229	West Virginia Economic Development Authority	Charleston	WV	Counties of Boone, Cabell, Calhoun, Clay, Fayette, Jackson, Kanawha, Lincoln, Logan, Mason, Mingo, Putnam, Raleigh, Roane, Wayne, Wirt, Wood and Wyoming.	WV, Charlestown
+230	Piedmont Triad Partnership	Piedmont Triad Area	NC	Alamance, Caswell, Davidson, Davie, Forsyth, Guilford, Montgomery, Randolph, Rockingham, Stokes, Surry, and Yadkin Counties	NC, Winston-Salem
+231	Port of Stockton	Stockton	CA		CA, San Francisco
+232	Kodiak Island Borough	Kodiak	AK		AK, Kodiak
+233	Dothan-Houston County Foreign Trade Zone, Inc.	Dothan	AL	Dothan (Houston/ Dale Counties), Alabama	FL, Panama City
+234	Gregg County, Texas	Gregg County	TX	Gregg County	LA, Shreveport-Bossier Cty
+235	Township of Lakewood	Lakewood	NJ	Burlington, Middlesex, Monmouth, Ocean, and Union Counties	PA, Philadelphia
+236	City of Palm Springs	Palm Springs	CA		CA, Palm Springs Regional Airport
+238	New River Valley Economic Development Alliance, Inc.	Dublin	VA	Alleghany, Amherst, Bedford, Bland, Botetourt, Campbell, Carroll, Craig, Floyd, Franklin, Giles, Grayson, Henry, Montgomery, Patrick, Pittsylvania, Pulaski, Roanoke, Rockbridge, Smyth, Tazewell, and Wythe Counties and the Cities of Bedford, Buena Vista, Covington, Danville, Galax, Lynchburg, Martinsville, Radford, Roanoke, and Salem	VA, Dublin, New River Valley Airport
+240	West Virginia Economic Development Authority	Martinsburg	WV		VA, Front Royal
+241	City of Fort Lauderdale	Fort Lauderdale	FL	A portion of Broward County	FL, Pt. Everglades
+242	County of Boundary	Boundary County	ID		ID, Eastport
+243	City of Victorville	Victorville	CA		CA, Southern California Logistics Airport
+244	March Joint Powers Authority	Riverside County	CA	Western Riverside County and a portion of the City of Lake Elsinore	CA, Los Angeles
+245	Economic Development Corporation of Decatur & Macon County	Decatur	IL		IL, Peoria
+246	City of Waco, Texas c/o Economic Development Division Greater Waco Chamber of Commerce	Waco	TX		TX, Dallas-Fort Worth
+247	Erie-Western Pennsylvania Port Authority	Erie	PA		PA, Erie
+248	City of Eureka, California	Eureka	CA		CA, Eureka
+249	Pensacola-Escambia County Promotion & Development Commission	Pensacola	FL	Escambia, Okaloosa and Santa Rosa Counties, FL	FL, Pensacola
+250	Sanford Airport Authority	Seminole County	FL		FL, Orlando-Sanford Airport
+252	City of Amarillo, c/o Amarillo Economic Development Corp.	Amarillo	TX	Armstrong, Oldham, Potter and Randall Counties	TX, Amarillo
+254	North Central Pennsylvania Regional Planning and Development Commission	Jefferson County	PA		PA, Pittsburgh
+255	Board of County Commissioners of Washington County	Washington County	MD	Washington County	MD, Baltimore
+257	County of Imperial Community and Economic Development	Imperial County	CA	Imperial County	CA, Calexico
+258	TexAmericas Center	Bowie County	TX	Bowie County (portion)	LA, Shreveport-Bossier Cty
+259	Koochiching Economic Development Authority	Koochiching County	MN	Koochiching County	MN, Int. Falls-Ranier
+260	City of Lubbock	Lubbock	TX	Garza, Hale, Hockley, Lubbock and Terry Counties	TX, Lubbock
+261	England Economic & Industrial Development District	Alexandria	LA	Rapides Parish	LA, Morgan City
+262	Northern Mississippi FTZ, Inc.	Southaven	MS	DeSoto, Lafayette, Marshall, Panola and Tate Counties	TN, Memphis
+265	City of Conroe	Conroe (Montgomery County)	TX		TX, Houston
+266	Dane County	Dane County	WI		WI, Milwaukee
+267	Municipal Airport Authority of the City of Fargo	Fargo	ND		ND, Hector International Airport
+269	Athens Economic Development Corporation	Athens	TX	City of Athens	TX, Dallas-Fort Worth
+270	Lawrence County Port Authority	Lawrence County	OH		WV, Charleston
+271	Jo-Carroll Foreign Trade Zone Board	Jo-Daviess & Carroll Counties	IL		IA, Davenport, Moline and Rock Island, IL
+272	Lehigh Valley Economic Development Corporation	Lehigh Valley	PA	Lehigh and Northampton Counties	PA, Lehigh Valley
+273	City of West Memphis Public Facilities Board	West Memphis	AR		TN, Memphis
+274	City and County of Butte–Silver Bow	Butte-Silver Bow	MT	Butte-Silver Bow County	MT, Butte
+275	Capital Region Airport Authority	Lansing	MI	Clinton, Eaton, Gratiot, Ingham, Isabella (portion), Jackson, Livingston, and Shiawassee Counties	MI, Lansing
+276	Kern County	Kern County, California	CA		CA, Los Angeles
+277	Greater Maricopa Foreign Trade Zone, Inc.	Western Maricopa County	AZ	A portion of Maricopa County	AZ, Phoenix
+279	Houma-Terrebonne Airport Commission	Terrebonne Parish	LA	Terrebonne Parish	LA, Morgan City
+280	Idaho Manufacturing Alliance	Caldwell, Idaho	ID	Ada, Canyon, and Elmore Counties	ID, Boise
+281	Miami-Dade County	Miami-Dade County	FL	Miami-Dade County	FL, Miami
+283	Northwest Tennessee Regional Port Authority	West Tennessee Area	TN	Crockett, Dyer, Fayette, Gibson, Hardeman, Haywood, Lake, Lauderdale, Madison, McNairy, Obion and Tipton Counties and portions of Carroll, Henderson, Henry and Weakley Counties	TN, Memphis
+284	Genesee Gateway Local Development Corp.	Genesee County	NY	Genesee County	NY, Rochester
+287	Tunica County	Tunica County	MS	Tunica County	TN, Memphis
+288	Northwest Iowa Development Corporation	Northwest Iowa	IA	Cherokee, Lyon, O'Brien, Osceola, Plymouth and Sioux Counties	SD, Sioux Falls
+289	Ontario County	Ontario County	NY	Livingston, Ontario, Wayne, Seneca, and Yates Counties	NY, Rochester
+291	Cameron Parish Port, Harbor and Terminal District	Cameron Parish	LA	Cameron Parish (Wards 3, 4, 5 & 6)	LA, Lake Charles
+294	Paducah McCracken County Riverport Authority	Western Kentucky	KY	portions of Livingston and McCracken Counties	IN, Evansville
+295	Pennsylvania Foreign Trade Zone Corporation	Central Pennsylvania	PA	Bedford, Blair, and Cambria Counties	PA, Pittsburgh
+296	Port of Vancouver USA	Vancouver, Washington	WA	Clark County	OR, Portland
+297	City of Lufkin	Lufkin, Texas	TX	City of Lufkin and a portion of its Extra Territorial Jurisdiction	TX, Port Arthur
+298	Jefferson County Economic Development Corporation	Jefferson County	CO	Boulder, Clear Creek, Gilpin and Jefferson Counties, Colorado	CO, Rocky Mountain Metropolitan Airport
+299	Tyler Economic Development Council	Smith County, Texas	TX	Smith County (portion)	LA, Shreveport-Bossier Cty
+300	Plaquemines Port, Harbor & Terminal District	Plaquemines Parish, Louisiana	LA	Plaquemines Parish	LA, New Orleans
+301	Land of Sky Regional Council	Western North Carolina	NC	Henderson County as well as portions of Buncombe, Haywood, Jackson and Transylvania Counties	SC, Greenville-Sptburg
+302	City of Socorro	Socorro, Texas	TX	City of Socorro	TX, Tornillo
+303	Port of Port Angeles	Clallam County	WA	Clallam County	WA, Port Angeles
